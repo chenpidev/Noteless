@@ -1,0 +1,17 @@
+# 统一使用 LF 换行，避免 Windows / macOS 贡献者产生无意义的整文件 diff
+* text=auto eol=lf
+
+# 二进制资源明确标记
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+*.mp4 binary
+*.m4a binary
+*.wav binary
